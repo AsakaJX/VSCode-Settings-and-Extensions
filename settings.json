@@ -1,0 +1,126 @@
+{
+  // --< General >---------------------------------------------------
+
+  "glassit.alpha": 215,
+  "workbench.colorTheme": "Gruvbox Material Dark",
+  "terminal.integrated.profiles.windows": {
+    "PowerShell": {
+      "source": "PowerShell",
+      "icon": "terminal-powershell"
+    },
+    "Command Prompt": {
+      "path": [
+        "${env:windir}\\Sysnative\\cmd.exe",
+        "${env:windir}\\System32\\cmd.exe"
+      ],
+      "args": [],
+      "icon": "terminal-cmd"
+    },
+    "Git Bash": {
+      "source": "Git Bash"
+    },
+    "Ubuntu-22.04 (WSL)": {
+      "path": "C:\\Windows\\System32\\wsl.exe",
+      "args": ["-d", "Ubuntu-22.04"]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "Ubuntu-22.04 (WSL)",
+
+  // --< Editor >----------------------------------------------------
+
+  "editor.lineNumbers": "on",
+
+  // --< Text >------------------------------------------------------
+
+  // "editor.fontFamily": "Figtree", this font is good for websites, but not for coding :(
+
+  // "editor.fontFamily": "'Monaspace Neon Var', 'JetBrainsMono Nerd Font'",
+  "editor.fontFamily": "'Annotation Mono', 'JetBrainsMono Nerd Font'",
+  "editor.fontLigatures": true,
+  "editor.wordWrap": "on",
+
+  // "editor.fontFamily": "MonoLisa",
+  // "editor.fontLigatures": "'ss11', 'liga'",
+
+  // "terminal.integrated.fontFamily": "'Monaspace Neon Var', 'JetBrainsMono Nerd Font'",
+  "terminal.integrated.fontFamily": "'Annotation Mono', 'JetBrainsMono Nerd Font'",
+  // "terminal.integrated.fontFamily": "'Maple Mono', 'JetBrainsMono Nerd Font'",
+
+  // MonoLisa feautures codes
+  // 	Best to have
+  // ss02 - Italic Script Version
+  // ss11 - Centered hexadecimal x 0xF
+  // liga - Coding ligatures
+  // 	Other
+  // frac - Fractions, turns 1/2 into ½
+  // onum - Old style numbers
+  // calt - Whitespace ligatures
+  // zero - Slashed zero
+  // ss01 - Normal asterisk
+  // ss03 - Alternative g
+  // ss04 - Other alternative g
+  // ss05 - Alternative ß
+  // ss06 - Alternative @
+  // ss07 - Alternative curly brackets {}
+  // ss08 - Alternative parenthesis ()
+  // ss09 - Alternative >= ligature
+  // ss10 - Other alternative >= ligature
+  // ss12 - Thin backslash
+  // ss13 - Alternative $
+  // ss14 - Alternative &
+  // ss15 - i without serif
+  // ss16 - r without serif
+  // ss17 - Alternative .= and ..= ligature
+  // ss18 - Alternative @
+
+  // "terminal.integrated.fontLigatures.enabled": true,
+  "editor.fontSize": 16,
+  "editor.fontWeight": "normal",
+  // "editor.fontLigatures": true,
+  "editor.fontVariations": true,
+  "editor.renderLineHighlight": "all",
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+
+  // --< Other >-----------------------------------------------------
+
+  "explorer.confirmDragAndDrop": false,
+  "workbench.editor.enablePreview": false,
+
+  // --< Formatting >------------------------------------------------
+
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // Prettier
+  "prettier.bracketSameLine": true,
+  "prettier.tabWidth": 2,
+  "prettier.singleQuote": true,
+
+  // Format on save
+  "editor.formatOnSave": true,
+  "editor.formatOnSaveMode": "file",
+
+  // Tab size
+  "editor.tabSize": 2,
+  "editor.detectIndentation": false,
+  "editor.insertSpaces": false,
+
+  "css.format.braceStyle": "collapse",
+  "emmet.extensionsPath": ["E:\\Programming\\_emmet snippets"],
+
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnType": false, // required
+    "editor.formatOnPaste": true, // optional
+    "editor.formatOnSave": true, // optional
+    "editor.formatOnSaveMode": "file", // required to format on save
+    "files.autoSave": "onFocusChange", // optional but recommended
+    "vs-code-prettier-eslint.prettierLast": false // set as "true" to run 'prettier' last not first
+  },
+  "prettier.prettierPath": "E:\\Programming\\Frontend\\_stuff\\node_modules\\prettier",
+  "explorer.confirmDelete": false
+}
